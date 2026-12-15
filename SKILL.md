@@ -1,0 +1,92 @@
+---
+name: deep-work
+description: Protect deep work in a distracted day. Use when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Covers: one deep block daily, calendar-protected, phone elsewhere; define the session outcome before starting; park distractions on paper; batch messages and meetings outside the block. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+license: MIT
+metadata:
+  author: Arun Dharavath
+  version: "0.1.0"
+---
+
+# Deep Work
+
+Hard problems need hours, not minutes between pings.
+
+## The method
+
+1. One deep block daily, calendar-protected, phone elsewhere.
+2. Define the session outcome before starting.
+3. park distractions on paper.
+4. Batch messages and meetings outside the block.
+5. Shutdown ritual: capture open loops, plan tomorrow first task.
+6. Measure finished hard things, not hours seated.
+
+## Rules
+
+- Multitasking is switching with a marketing name.
+- Environment beats willpower.
+- design both.
+- Teach the reflex: block protected, outcome named, loops captured.
+
+## When to use this
+
+Use deep-work when when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Protect deep work in a distracted day.
+
+**Why:** Hard problems need hours, not minutes between pings. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: One deep block daily, calendar-protected, phone elsewhere; Define the session outcome before starting; park distractions on paper; Batch messages and meetings outside the block; Shutdown ritual; Measure finished hard things, not hours seated; One deep block daily, calendar-protected, phone elsewhere; Define the session outcome before starting; park distractions on paper; Batch messages and meetings outside the block; Shutdown ritual; Measure finished hard things, not hours seated. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when focus is fragmented, notifications rule the schedule, or hard problems never get uninterrupted time. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["One deep block daily calendarprotected pho"] --> S1["Define the session outcome before starting"] --> S2["park distractions on paper"] --> S3["Batch messages and meetings outside the bl"] --> S4["Shutdown ritual"] --> S5["Measure finished hard things not hours sea"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. One deep block daily, calendar-protected, phone elsewhere.
+2. Define the session outcome before starting.
+3. park distractions on paper.
+4. Batch messages and meetings outside the block.
+5. Shutdown ritual: capture open loops, plan tomorrow first task.
+6. Measure finished hard things, not hours seated.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Multitasking is switching with a marketing name.
+- Environment beats willpower.
+- design both.
+- Teach the reflex: block protected, outcome named, loops captured.
+
+## Finish checklist
+
+- [ ] One deep block daily calendarprotected pho
+- [ ] Define the session outcome before starting
+- [ ] park distractions on paper
+- [ ] Batch messages and meetings outside the bl
+- [ ] Shutdown ritual
+- [ ] Measure finished hard things not hours sea
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
